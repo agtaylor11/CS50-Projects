@@ -1,0 +1,20 @@
+sort1 uses: Bubble Sort
+
+Sort1 random10000.txt took .202s of real time
+Sort1 sorted10000.txt took .042s
+
+How do you know?: The drop in sorted vs. random indicates that if there is a sorted list, then the sort does not need to keep going.
+
+sort2 uses: Merge Sort
+
+Sort2 random10000.txt took .049s
+Sort2 sorted.10000.txt took .54s
+
+How do you know?: Consistently fast for both random vs. sorted. Merge sort is not reliant on the same processes as other sorts. Since it always breaks the values into halves.
+
+sort3 uses: Selection Sort
+
+Sort3 random10000.txt took .180s
+Sort3 sorted.10000.txt took .128s
+
+How do you know? Consistent speeds even when random vs. sorted. Slow speeds on both. Since selection sort has to go through the entire list it will always take time for validation. 
